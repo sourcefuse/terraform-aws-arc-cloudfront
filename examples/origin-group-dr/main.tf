@@ -4,7 +4,7 @@
 
 module "tags" {
   source  = "sourcefuse/arc-tags/aws"
-  version = "1.2.3"
+  version = "1.2.9"
 
   environment = var.environment
   project     = var.project_name
@@ -20,7 +20,7 @@ module "tags" {
 
 module "primary_bucket" {
   source  = "sourcefuse/arc-s3/aws"
-  version = "0.0.7"
+  version = "0.0.9"
 
   name = "${var.project_name}-primary-${random_id.bucket_suffix.hex}"
   acl  = "private"
@@ -30,7 +30,7 @@ module "primary_bucket" {
 
 module "secondary_bucket" {
   source  = "sourcefuse/arc-s3/aws"
-  version = "0.0.7"
+  version = "0.0.9"
 
   providers = {
     aws = aws.dr

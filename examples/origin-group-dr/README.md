@@ -45,32 +45,32 @@ The distribution will automatically failover to the secondary origin when the pr
 
 | Name | Version |
 |------|---------|
-| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.5 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 5.0, < 7.0 |
-| <a name="requirement_random"></a> [random](#requirement\_random) | 3.7.2 |
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.17.0 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | ~> 6.0 |
+| <a name="requirement_random"></a> [random](#requirement\_random) | ~> 3.9 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws.dr"></a> [aws.dr](#provider\_aws.dr) | 6.20.0 |
-| <a name="provider_random"></a> [random](#provider\_random) | 3.7.2 |
+| <a name="provider_aws.dr"></a> [aws.dr](#provider\_aws.dr) | 6.75.0 |
+| <a name="provider_random"></a> [random](#provider\_random) | 3.9.1 |
 
 ## Modules
 
 | Name | Source | Version |
 |------|--------|---------|
 | <a name="module_cloudfront"></a> [cloudfront](#module\_cloudfront) | ../../ | n/a |
-| <a name="module_primary_bucket"></a> [primary\_bucket](#module\_primary\_bucket) | sourcefuse/arc-s3/aws | 0.0.7 |
-| <a name="module_secondary_bucket"></a> [secondary\_bucket](#module\_secondary\_bucket) | sourcefuse/arc-s3/aws | 0.0.7 |
-| <a name="module_tags"></a> [tags](#module\_tags) | sourcefuse/arc-tags/aws | 1.2.3 |
+| <a name="module_primary_bucket"></a> [primary\_bucket](#module\_primary\_bucket) | sourcefuse/arc-s3/aws | 0.0.9 |
+| <a name="module_secondary_bucket"></a> [secondary\_bucket](#module\_secondary\_bucket) | sourcefuse/arc-s3/aws | 0.0.9 |
+| <a name="module_tags"></a> [tags](#module\_tags) | sourcefuse/arc-tags/aws | 1.2.9 |
 
 ## Resources
 
 | Name | Type |
 |------|------|
 | [aws_s3_bucket_policy.dr_cdn_bucket_policy](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket_policy) | resource |
-| [random_id.bucket_suffix](https://registry.terraform.io/providers/hashicorp/random/3.7.2/docs/resources/id) | resource |
+| [random_id.bucket_suffix](https://registry.terraform.io/providers/hashicorp/random/latest/docs/resources/id) | resource |
 
 ## Inputs
 
