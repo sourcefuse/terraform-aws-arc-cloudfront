@@ -1,6 +1,6 @@
 module "tags" {
   source  = "sourcefuse/arc-tags/aws"
-  version = "1.2.3"
+  version = "1.2.9"
 
   environment = "dev"
   project     = "test"

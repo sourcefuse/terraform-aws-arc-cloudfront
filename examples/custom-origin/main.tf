@@ -4,7 +4,7 @@
 
 module "tags" {
   source  = "sourcefuse/arc-tags/aws"
-  version = "1.2.3"
+  version = "1.2.9"
 
   environment = var.environment
   project     = var.project_name
@@ -20,10 +20,9 @@ module "tags" {
 
 module "cloudfront" {
   source  = "sourcefuse/arc-cloudfront/aws"
-  version = "4.1.3"
+  version = "4.2.2"
 
   origins                = local.cloudfront_config.origins
-  namespace              = local.cloudfront_config.namespace
   description            = local.cloudfront_config.description
   default_root_object    = local.cloudfront_config.default_root_object
   route53_root_domain    = local.cloudfront_config.route53_root_domain
